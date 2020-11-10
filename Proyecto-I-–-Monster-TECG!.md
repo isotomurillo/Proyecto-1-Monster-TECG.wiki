@@ -20,6 +20,8 @@ El jugador debe poder elegir en ser anfitrión de la partida o unirse como invit
 
 
 *Problemas encontrados:
+ Se complicó la inclusión de de la forma para lograr el cambio de objetos entre los programas
+ Además de la utilización de archivos Json
 
 *Lecciones aprendidas:
 Para este proyecto toco la investigación sobre el manejo de datos a través de Json y Jackson para la serialización y deserealización de los mensajes entre ambas aplicaciones.
